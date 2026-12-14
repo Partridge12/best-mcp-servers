@@ -1015,6 +1015,18 @@
       "description": "An interactive tldraw canvas for agents, via the MCP app spec."
     },
     {
+      "slug": "kite",
+      "name": "Kite MCP",
+      "profile": "https://bestmcpservers.ai/servers/kite",
+      "repo": "https://github.com/kitedotnew/kite-agent-plugins",
+      "docs": "https://kite.new",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "design-media",
+      "description": "Hosted MCP server that lets Claude, ChatGPT, Cursor or Codex draw editable layers on the Kite design canvas."
+    },
+    {
       "slug": "trello",
       "name": "Trello MCP",
       "profile": "https://bestmcpservers.ai/servers/trello",
