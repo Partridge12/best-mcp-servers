@@ -1085,6 +1085,18 @@
       "official": true,
       "category": "productivity",
       "description": "Governed access to 10,000+ apps through Zapier."
+    },
+    {
+      "slug": "leadsets",
+      "name": "Leadsets MCP",
+      "profile": null,
+      "repo": "https://github.com/leadsets/leadsets-mcp",
+      "docs": "https://www.leadsets.ai/docs",
+      "stars": 0,
+      "stars_are_parent_repo": false,
+      "official": true,
+      "category": "search",
+      "description": "Remote MCP server for B2B people and company search, enrichment, work email verification and company website scraping."
     }
   ]
 }
