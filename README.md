@@ -5,7 +5,7 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **83 servers** (64 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **84 servers** (65 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
 Know a server that belongs here? [Submit it](#how-to-submit).
 
@@ -20,7 +20,7 @@ Know a server that belongs here? [Submit it](#how-to-submit).
 - [AI & Agents](#ai--agents) (5)
 - [Files & Documents](#files--documents) (5)
 - [Monitoring & Observability](#monitoring--observability) (5)
-- [Design, Image & Media](#design-image--media) (3)
+- [Design, Image & Media](#design-image--media) (4)
 - [Finance & Payments](#finance--payments) (3)
 - [Communication & Messaging](#communication--messaging) (1)
 - [Maps, Travel & Weather](#maps-travel--weather) (1)
@@ -156,6 +156,7 @@ Design tools, image, audio and video.
 - **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
 - **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
 - **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
+- **[OrkasVideoStudio](https://bestmcpservers.ai/servers/orkas-videostudio)** · `Official` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · ★ 676 (parent repo) — Create motion-graphics scenes and edit local video footage from a coding agent over stdio MCP.
 
 ## Finance & Payments
 
